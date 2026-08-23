@@ -5,7 +5,7 @@
 ### Engineer · Builder · Problem Solver
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+things+that+actually+work.;Turning+coffee+into+code.;Always+learning.+Always+shipping."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Building+reliable+systems;Backend+%26+automation;APIs%2C+tools%2C+and+infrastructure;Always+learning"
   alt="Typing SVG"
 />
 
