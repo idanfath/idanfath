@@ -1,13 +1,16 @@
+<div align="center">
 
+# Hey, I'm Zidan 👋
 
-<h1 align="center"><samp>Hi there, i'm
-<a href="https://github.com/idanfath" target="_blank">@idanfath</a></samp>
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></h1>
-</p>
+### Engineer · Builder · Problem Solver
 
-<img align="left" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHc5M3RkdzVmOHR1MDJrY2w3c2E2MnJhNGl2dGdvMW03MTFvcjR4NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HzPtbOKyBoBFsK4hyc/giphy.webp" height="340" width="300" style="object-fit: cover; "/>
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+things+that+actually+work.;Turning+coffee+into+code.;Always+learning.+Always+shipping."
+  alt="Typing SVG"
+/>
 
-<!-- repos   • {{ REPOSITORIES }} ({{ REPOSITORIES_CONTRIBUTED_TO }} contributed)
-commits • {{ COMMITS }}
-issues  • {{ ISSUES }}
-stars   • {{ STARS }} -->
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/idanfath)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/idanfath/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zidanfath72@gmail.com)
+
+</div>
