@@ -9,13 +9,3 @@
     <a href="https://www.linkedin.com/in/idanfath/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-245C80?style=for-the-badge"></a>
   </p>
 </div>
-
----
-
-I build APIs, backend services, and tools that take manual steps out of everyday work.
-
-| What I build | What it does |
-| :--- | :--- |
-| **Backend services** | Give applications a reliable way to exchange and process data. |
-| **Automation &amp; CLI tools** | Turn repeated steps into a command you can run again. |
-| **Integrations** | Connect the tools and services people already use. |
